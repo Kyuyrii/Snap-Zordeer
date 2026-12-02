@@ -1,6 +1,6 @@
 name: zordeer
 base: core26
-version: '11.1'
+version: '11.2'
 adopt-info: zordeer
 platforms:
   amd64:
