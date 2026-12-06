@@ -1,6 +1,6 @@
 name: zordeer
 base: core26
-version: '11.2'
+version: '13.0'
 adopt-info: zordeer
 platforms:
   amd64:
@@ -19,7 +19,7 @@ apps:
     environment:
       HOME: $SNAP_USER_COMMON
       QT_QPA_PLATFORMTHEME: xdgdesktopportal
-      PYTHONPATH: $SNAP/usr/lib/python3/dist-packages:$PYTHONPATH
+      PYTHONPATH: $SNAP/kf6/usr/lib/python3/dist-packages:$SNAP/usr/lib/python3/dist-packages
       BWRAP: $SNAP/bin/bwrap
       PRESSURE_VESSEL_BWRAP: $SNAP/bin/bwrap
     extensions: [kde-neon-6]
@@ -56,10 +56,7 @@ parts:
   python-packages:
     plugin: nil
     stage-packages:
-      - python3-pyqt6
-      - python3-requests
-      - python3-psutil
-      - python3-tomlkit
+      - python3-jeepney
     prime: [usr/lib/python3/dist-packages]
 
   proot-next:
