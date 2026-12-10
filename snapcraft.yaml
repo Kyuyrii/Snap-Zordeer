@@ -1,6 +1,6 @@
 name: zordeer
 base: core26
-version: '13.0'
+version: '15.0'
 adopt-info: zordeer
 platforms:
   amd64:
@@ -53,14 +53,7 @@ layout:
     symlink: $SNAP/zordeer-runtime/usr/lib/mangohud
 
 parts:
-  python-packages:
-    plugin: nil
-    stage-packages:
-      - python3-jeepney
-    prime: [usr/lib/python3/dist-packages]
-
   proot-next:
-    after: [python-packages]
     plugin: nil
     build-packages: [curl]
     override-build: |
