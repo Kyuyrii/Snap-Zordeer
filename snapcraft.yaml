@@ -17,6 +17,7 @@ apps:
     desktop: usr/share/applications/io.github.kyuyrii.zordeer.desktop
     common-id: io.github.kyuyrii.zordeer
     environment:
+      HOME: $SNAP_USER_COMMON
       PYTHONPATH: $SNAP/kf6/usr/lib/python3/dist-packages
       BWRAP: $SNAP/bin/bwrap
       PRESSURE_VESSEL_BWRAP: $SNAP/bin/bwrap
