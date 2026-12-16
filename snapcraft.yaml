@@ -1,6 +1,6 @@
 name: zordeer
 base: core26
-version: '16.0'
+version: '17.0'
 adopt-info: zordeer
 platforms:
   amd64:
@@ -8,7 +8,7 @@ platforms:
     build-for: [amd64]
 grade: stable
 confinement: strict
-icon: io.github.kyuyrii.zordeer.png
+icon: io.github.kyuyrii.zordeer.svg
 
 apps:
   zordeer:
